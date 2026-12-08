@@ -17,3 +17,9 @@ hl.window_rule({
   match = { class = "scrcpy" },
   float = true,
 })
+
+hl.window_rule({
+  name = "Xephyr_on_workspace_4",
+  match = { class = "Xephyr" },
+  workspace = "4",
+})

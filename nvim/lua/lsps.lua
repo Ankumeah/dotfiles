@@ -11,4 +11,5 @@ return {
   "cssls",
   "gopls",
   "just",
+  "sqls",
 }
